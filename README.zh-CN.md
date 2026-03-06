@@ -17,12 +17,15 @@
 ## 仓库结构
 
 ```text
-skills/public/reading-cloze-builder/
-├── SKILL.md
-├── assets/
-│   └── day_test_template_v2.md
-└── scripts/
-    └── build_output.py
+.
+├── README.md
+├── README.zh-CN.md
+└── reading-cloze-builder/
+    ├── SKILL.md
+    ├── assets/
+    │   └── day_test_template_v2.md
+    └── scripts/
+        └── build_output.py
 ```
 
 ## 适用场景
@@ -41,8 +44,8 @@ skills/public/reading-cloze-builder/
 ## 示例命令
 
 ```bash
-python3 skills/public/reading-cloze-builder/scripts/build_output.py \
-  --template skills/public/reading-cloze-builder/assets/day_test_template_v2.md \
+python3 reading-cloze-builder/scripts/build_output.py \
+  --template reading-cloze-builder/assets/day_test_template_v2.md \
   --article article.md \
   --group task1.txt \
   --task2 task2.txt \
@@ -58,7 +61,7 @@ python3 skills/public/reading-cloze-builder/scripts/build_output.py \
 
 ```bash
 python3 /opt/homebrew/lib/node_modules/openclaw/skills/skill-creator/scripts/package_skill.py \
-  skills/public/reading-cloze-builder \
+  reading-cloze-builder \
   dist
 ```
 
