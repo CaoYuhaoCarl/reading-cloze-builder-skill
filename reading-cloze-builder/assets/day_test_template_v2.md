@@ -6,7 +6,7 @@
 ## 核心词汇
 
 ```task1_prompt
-Task 1：提取最影响理解文本核心单词（人名、地名等专有词不要提取），共计20个，难度不能超过B1，务必理解[group_format_template](group_format_template.md)模版，并严格按照其格式要求输出，然后将其输出到下方空处👇🏻：
+Task 1：提取最影响理解文本核心单词（人名、地名等专有词不要提取），共计20个，难度不能超过B1。务必先读取并严格遵循 [assets/group_format_template.md](group_format_template.md) 的排版格式要求，再将结果输出到下方空处👇🏻：
 ```
 
 [Task 1输出结果处]

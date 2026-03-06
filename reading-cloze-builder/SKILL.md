@@ -10,12 +10,13 @@ Create a completed Day_test-style worksheet from an article and keep the five ta
 ## Workflow
 
 1. Read the source markdown and identify the article body plus the five task slots.
-2. Extract 20 core words that most affect comprehension.
-3. Mark all 20 words in the full article with `==word==`.
-4. Select 10 words from the 20-word group for testing.
-5. Replace those 10 words once each with numbered blanks in reading order.
-6. Produce Task 5 by marking those same 10 words with `==word==` in the original article.
-7. Save the completed markdown as a new file instead of overwriting the original unless the user explicitly asks.
+2. Read `assets/group_format_template.md` before generating Task 1.
+3. Extract 20 core words that most affect comprehension.
+4. Mark all 20 words in the full article with `==word==`.
+5. Select 10 words from the 20-word group for testing.
+6. Replace those 10 words once each with numbered blanks in reading order.
+7. Produce Task 5 by marking those same 10 words with `==word==` in the original article.
+8. Save the completed markdown as a new file instead of overwriting the original unless the user explicitly asks.
 
 ## Selection Rules
 
@@ -26,7 +27,9 @@ Follow these rules:
 - Keep difficulty at B1 or below when possible.
 - Prefer words that affect comprehension of policy, action, cause/effect, attitude, and evidence.
 - Keep inflected forms if the article uses them and that form matters for downstream masking.
-- If the referenced `group_format_template.md` is missing, use a clean `[Group]` list and tell the user briefly.
+- Strictly follow `assets/group_format_template.md` for the Group block layout.
+- Keep the same visual style as the template, including the heading pattern, frequency tag, Chinese gloss line, example sentence line, optional collocation/translation/derived-word lines, and separator line.
+- If some fields are unavailable, preserve the template structure as closely as possible and omit only the missing content itself.
 
 ### Task 2: full-group masking
 
@@ -64,11 +67,12 @@ Before delivering:
 - Verify each Task 4 blank corresponds to one Task 3 word in order.
 - Verify Task 5 highlights the same 10 words selected in Task 3.
 - Verify no sentence contributes more than one Task 3 word.
+- Verify Task 1 visually matches the Group template style.
 
 ## Output Pattern
 
 Unless the user gives a stricter format, use this structure:
-- `[Group]` followed by a numbered list for Task 1.
+- A Group block that matches `assets/group_format_template.md` for Task 1.
 - A fully rendered article block for Tasks 2, 4, and 5.
 - A numbered list for Task 3.
 
@@ -77,6 +81,7 @@ Unless the user gives a stricter format, use this structure:
 ### assets/
 
 - `assets/day_test_template_v2.md`: blank worksheet template mirroring the provided Day_test layout.
+- `assets/group_format_template.md`: required formatting reference for the Task 1 Group block.
 
 ### scripts/
 
